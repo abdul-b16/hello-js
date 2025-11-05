@@ -1,0 +1,1 @@
+console.log("name: Audu Abdulbasit Ishaq, age: 18, favorite programming language: JavaScript")
